@@ -36,8 +36,9 @@ export default function PrivacyPage() {
           You can browse listings without an account. The website and earlier
           mobile app versions may offer account and contribution features.
           The planned iPhone Version 1.0 is designed for browsing without
-          registering or creating an anonymous account, with listing corrections
-          sent by email. Existing accounts are not automatically deleted.
+          registering or creating an anonymous account. Listing corrections
+          are sent by email. Earlier installations may retain an existing
+          anonymous or email-linked account and refresh its session.
         </p>
 
         <section className="grid gap-3">
@@ -57,11 +58,12 @@ export default function PrivacyPage() {
           </p>
           <p>
             <strong className="font-medium">Account identifier.</strong> When
-            use account-based contribution features on the website or in
+            you use account-based contribution features on the website or in
             earlier app versions, we may create or reuse an account ID
             to associate those actions with your account. Until you add
-            an email, that account may be anonymous. A session and local
-            account-related information may be stored on your device.
+            an email, that account may be anonymous. Earlier app installations
+            may retain local session information, an account identifier, and
+            records of pending account-related actions.
           </p>
           <p>
             <strong className="font-medium">Listings you submit.</strong> A
@@ -72,11 +74,12 @@ export default function PrivacyPage() {
           </p>
           <p>
             <strong className="font-medium">Reports and confirmations.</strong>{" "}
-            If you tell us a listing is wrong, we store the reason, an
-            optional note, and your account id. If you confirm a listing is
-            still accurate, we store that confirmation and any contribution
-            points connected to your account, where these contribution
-            features are available.
+            Where account-based contributions are available, reports may
+            contain a listing ID, account ID, reason, optional note, status,
+            and timestamps. Confirmations may be associated with an account
+            and contribution points. Existing reports and confirmations may
+            remain in our records. Email corrections in the planned iPhone
+            release are handled as support communications instead.
           </p>
           <p>
             <strong className="font-medium">Support communications.</strong>{" "}
@@ -86,14 +89,25 @@ export default function PrivacyPage() {
             Please do not send passwords or verification codes.
           </p>
           <p>
+            <strong className="font-medium">Account deletion requests.</strong>{" "}
+            The planned iPhone release includes a deletion-request and status
+            option for existing signed-in account holders. A request records
+            the account identifier, request status, and relevant dates.
+            A private receipt is intended to allow status checks without
+            signing in. Keep that receipt private: someone who obtains it
+            can see the request status and dates.
+          </p>
+          <p>
             <strong className="font-medium">Location.</strong> The mobile app
-            may request foreground location permission while you use the map.
-            With permission, your device can use its location for map
-            functionality. Platform mapping services also turn venue addresses
-            into map pins. Background location and friend-alert features are
-            not planned for iPhone Version 1.0. The website does not ask for
-            device location. If you open directions, the venue address is sent
-            to Apple Maps or Google Maps.
+            requests foreground location permission before using platform
+            geocoding services to turn venue addresses into map pins. In the
+            planned iPhone Version 1.0, map pins are based on venue addresses
+            rather than your current position. Background location and
+            friend-alert features are not planned for this release. The
+            website does not ask for device location. If you open directions,
+            the venue name and available address information are sent to
+            Apple Maps or Google Maps. The mapping provider handles information
+            according to its own terms and privacy settings.
           </p>
           <p>
             <strong className="font-medium">Technical data.</strong> We do not
@@ -165,12 +179,15 @@ export default function PrivacyPage() {
             How long we keep information
           </h2>
           <p>
-            We keep account information while your account is active and as
-            long as we need it to operate {PRODUCT_NAME}. Venue listings that
-            we approve may stay public because they describe a place.
+            We keep account information while your account is active.
+            Retention of support messages, operational records, and backups
+            depends on the purpose for which the information is kept and
+            applicable obligations. Venue listings that we approve may stay
+            public because they describe a place.
           </p>
           <p>
-            For account deletion or other privacy requests, contact{" "}
+            For privacy questions, account access issues, or deletion
+            inquiries about the website or earlier app versions, contact{" "}
             <a
               href={`mailto:${SUPPORT_EMAIL}`}
               className="text-[var(--amber-deep)] underline underline-offset-4 outline-none ring-[var(--amber)] focus-visible:ring-2"
@@ -179,10 +196,11 @@ export default function PrivacyPage() {
             </a>. If your account has a linked email, use that address when
             possible. Otherwise, tell us that the account is unlinked.
             We may need to verify account ownership before processing your
-            request. Do not send passwords or verification codes. We may
-            retain limited information where needed for security or legal
-            obligations. Signing out removes the session on that device;
-            it does not delete the account.
+            request. Do not send passwords, verification codes, or private
+            deletion receipts. The planned iPhone release is intended to
+            allow existing signed-in users to initiate a deletion request
+            and check its status in the app. Signing out or submitting a
+            request does not itself delete an account.
           </p>
         </section>
 
