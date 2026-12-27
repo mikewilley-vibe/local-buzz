@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { PRODUCT_NAME, SUPPORT_EMAIL } from "@/lib/brand";
 
-const LAST_UPDATED = "September 23, 2026";
+const LAST_UPDATED = "December 27, 2026";
 
 export const metadata: Metadata = {
   title: `Privacy Policy — ${PRODUCT_NAME}`,
@@ -33,8 +33,11 @@ export default function PrivacyPage() {
           us to delete it.
         </p>
         <p>
-          You can browse listings without an account. We ask for more
-          information when you contribute, save an email, or open the map.
+          You can browse listings without an account. The website and earlier
+          mobile app versions may offer account and contribution features.
+          The planned iPhone Version 1.0 is designed for browsing without
+          registering or creating an anonymous account, with listing corrections
+          sent by email. Existing accounts are not automatically deleted.
         </p>
 
         <section className="grid gap-3">
@@ -44,8 +47,8 @@ export default function PrivacyPage() {
           <p>
             <strong className="font-medium">Account email.</strong> If you
             create or sign in to an account, we collect your email address.
-            The website sends a sign-in link. The mobile app sends a one-time
-            code. Email is optional for browsing.
+            The website sends a sign-in link; earlier mobile app versions may
+            send a one-time code. Email is optional for browsing.
           </p>
           <p>
             <strong className="font-medium">Display name.</strong> On the
@@ -54,10 +57,11 @@ export default function PrivacyPage() {
           </p>
           <p>
             <strong className="font-medium">Account identifier.</strong> When
-            you confirm a listing, report a problem, or submit a listing, we
-            create or reuse an account id so those actions stay with you.
-            Until you add an email, that account is anonymous. A session is
-            stored on your device so you can stay signed in.
+            use account-based contribution features on the website or in
+            earlier app versions, we may create or reuse an account ID
+            to associate those actions with your account. Until you add
+            an email, that account may be anonymous. A session and local
+            account-related information may be stored on your device.
           </p>
           <p>
             <strong className="font-medium">Listings you submit.</strong> A
@@ -71,16 +75,25 @@ export default function PrivacyPage() {
             If you tell us a listing is wrong, we store the reason, an
             optional note, and your account id. If you confirm a listing is
             still accurate, we store that confirmation and any contribution
-            points connected to your account.
+            points connected to your account, where these contribution
+            features are available.
+          </p>
+          <p>
+            <strong className="font-medium">Support communications.</strong>{" "}
+            When you email us, we receive your email address, message, and
+            any attachments you choose to send. We use this information to
+            respond, investigate issues, and review listing corrections.
+            Please do not send passwords or verification codes.
           </p>
           <p>
             <strong className="font-medium">Location.</strong> The mobile app
-            asks for location permission while you use the map so the phone
-            can turn a venue’s street address into a map pin. We do not read
-            or store your device’s current location, and we do not track where
-            you go. The website does not ask for device location. If you open
-            directions, the venue address is sent to Apple Maps or Google
-            Maps.
+            may request foreground location permission while you use the map.
+            With permission, your device can use its location for map
+            functionality. Platform mapping services also turn venue addresses
+            into map pins. Background location and friend-alert features are
+            not planned for iPhone Version 1.0. The website does not ask for
+            device location. If you open directions, the venue address is sent
+            to Apple Maps or Google Maps.
           </p>
           <p>
             <strong className="font-medium">Technical data.</strong> We do not
@@ -100,7 +113,7 @@ export default function PrivacyPage() {
           <ul className="grid list-disc gap-2 pl-5">
             <li>Run {PRODUCT_NAME} and show listings</li>
             <li>Sign you in and keep your contributions with your account</li>
-            <li>Review submissions and reports</li>
+            <li>Review submissions, reports, and support messages</li>
             <li>Place venue pins on the map</li>
             <li>
               Keep the service secure and understand basic usage so we can
@@ -129,6 +142,10 @@ export default function PrivacyPage() {
               website.
             </li>
             <li>
+              <strong className="font-medium">Gmail</strong> handles email
+              sent to our support inbox.
+            </li>
+            <li>
               <strong className="font-medium">Apple and Google</strong> when
               you download the app from the App Store or Google Play, when the
               phone’s map tools turn a venue address into a pin, or when you
@@ -153,18 +170,19 @@ export default function PrivacyPage() {
             we approve may stay public because they describe a place.
           </p>
           <p>
-            To delete your account or personal information, email{" "}
+            For account deletion or other privacy requests, contact{" "}
             <a
               href={`mailto:${SUPPORT_EMAIL}`}
               className="text-[var(--amber-deep)] underline underline-offset-4 outline-none ring-[var(--amber)] focus-visible:ring-2"
             >
               {SUPPORT_EMAIL}
-            </a>{" "}
-            from the address on the account and ask us to delete it. We will
-            delete the email, display name, and other personal information we
-            can tie to that account. We may keep a limited record if we need
-            it for security, moderation, or a legal duty. Signing out removes
-            the session on that device. It does not delete the account.
+            </a>. If your account has a linked email, use that address when
+            possible. Otherwise, tell us that the account is unlinked.
+            We may need to verify account ownership before processing your
+            request. Do not send passwords or verification codes. We may
+            retain limited information where needed for security or legal
+            obligations. Signing out removes the session on that device;
+            it does not delete the account.
           </p>
         </section>
 
