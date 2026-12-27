@@ -10,15 +10,15 @@ export const metadata: Metadata = {
 const topics = [
   {
     title: "Signing in",
-    body: "Browsing does not require an account. To keep contributions with you, add your email. The website sends a sign-in link. The app sends a one-time code. Check spam if it does not arrive, then request another.",
+    body: "Browsing does not require an account. The website supports email sign-in links, and earlier app versions may use a one-time code. The planned iPhone Version 1.0 focuses on browsing without registration. If you need help with an existing account, email us.",
   },
   {
     title: "Adding a listing",
-    body: "Use Add a listing on the website, or submit from the app. Include the venue, city, days, and what is happening. Community submissions are reviewed before they appear on the calendar.",
+    body: "Use Add a listing on the website where available, or email us your suggestion. Include the venue, city, days, and what is happening. Community submissions are reviewed before they appear on the calendar. In-app submissions are not planned for iPhone Version 1.0.",
   },
   {
     title: "Incorrect listing",
-    body: "Open the listing and send a report with what changed, or email us the venue name and what is wrong. We review reports before we update the public calendar.",
+    body: "Email us the venue name, listing, and what needs correcting. Where a report option is available on the website or an earlier app version, you can also use it. We review reports before we update the public calendar.",
   },
   {
     title: "App Store and TestFlight",
