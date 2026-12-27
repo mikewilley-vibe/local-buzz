@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 const topics = [
   {
     title: "Signing in",
-    body: "Browsing does not require an account. The website supports email sign-in links, and earlier app versions may use a one-time code. The planned iPhone Version 1.0 focuses on browsing without registration. If you need help with an existing account, email us.",
+    body: "Browsing does not require an account. The website supports email sign-in links, and earlier app versions may use a one-time code. The planned iPhone Version 1.0 focuses on browsing without registration. If you need help accessing an existing account, email us. The planned iPhone release includes an account deletion request and status option for existing signed-in account holders.",
   },
   {
     title: "Adding a listing",
