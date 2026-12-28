@@ -10,11 +10,11 @@ export const metadata: Metadata = {
 const topics = [
   {
     title: "Signing in",
-    body: "Browsing does not require an account. The website supports email sign-in links, and earlier app versions may use a one-time code. The planned iPhone Version 1.0 focuses on browsing without registration. If you need help accessing an existing account, email us. The planned iPhone release includes an account deletion request and status option for existing signed-in account holders.",
+    body: "Browsing does not require an account. The website supports email sign-in links, and earlier app versions may use a one-time code. The iPhone Version 1.0 focuses on browsing without registration. If you need help accessing an existing account, email us. iPhone Version 1.0 does not provide an in-app account deletion request or status option.",
   },
   {
     title: "Adding a listing",
-    body: "Use Add a listing on the website where available, or email us your suggestion. Include the venue, city, days, and what is happening. Community submissions are reviewed before they appear on the calendar. In-app submissions are not planned for iPhone Version 1.0.",
+    body: "Use Add a listing on the website where available, or email us your suggestion. Include the venue, city, days, and what is happening. Community submissions are reviewed before they appear on the calendar. In-app submissions are disabled in iPhone Version 1.0.",
   },
   {
     title: "Incorrect listing",
