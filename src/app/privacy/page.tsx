@@ -33,12 +33,7 @@ export default function PrivacyPage() {
           us to delete it.
         </p>
         <p>
-          You can browse listings without an account. The website and earlier
-          mobile app versions may offer account and contribution features.
-          The planned iPhone Version 1.0 is designed for browsing without
-          registering or creating an anonymous account. Listing corrections
-          are sent by email. Earlier installations may retain an existing
-          anonymous or email-linked account and refresh its session.
+          You can browse listings without an account. The website and earlier mobile app versions may offer account and contribution features. In iPhone Version 1.0, browsing does not require registration or creation of an anonymous account. Registration, account linking, listing submissions, reports, confirmations and friend alerts are disabled in this version. Listing corrections can be sent by email. Earlier installations may retain an existing anonymous or email-linked account and refresh its session.
         </p>
 
         <section className="grid gap-3">
@@ -78,7 +73,7 @@ export default function PrivacyPage() {
             contain a listing ID, account ID, reason, optional note, status,
             and timestamps. Confirmations may be associated with an account
             and contribution points. Existing reports and confirmations may
-            remain in our records. Email corrections in the planned iPhone
+            remain in our records. Email corrections in the iPhone
             release are handled as support communications instead.
           </p>
           <p>
@@ -90,20 +85,15 @@ export default function PrivacyPage() {
           </p>
           <p>
             <strong className="font-medium">Account deletion requests.</strong>{" "}
-            The planned iPhone release includes a deletion-request and status
-            option for existing signed-in account holders. A request records
-            the account identifier, request status, and relevant dates.
-            A private receipt is intended to allow status checks without
-            signing in. Keep that receipt private: someone who obtains it
-            can see the request status and dates.
+            Version 1.0 does not provide an in-app account deletion request or status option. Existing account records may remain. For privacy questions, contact us using the address below.
           </p>
           <p>
             <strong className="font-medium">Location.</strong> The mobile app
             requests foreground location permission before using platform
             geocoding services to turn venue addresses into map pins. In the
-            planned iPhone Version 1.0, map pins are based on venue addresses
+            iPhone Version 1.0, map pins are based on venue addresses
             rather than your current position. Background location and
-            friend-alert features are not planned for this release. The
+            friend-alert features are disabled in this release. The
             website does not ask for device location. If you open directions,
             the venue name and available address information are sent to
             Apple Maps or Google Maps. The mapping provider handles information
@@ -193,14 +183,7 @@ export default function PrivacyPage() {
               className="text-[var(--amber-deep)] underline underline-offset-4 outline-none ring-[var(--amber)] focus-visible:ring-2"
             >
               {SUPPORT_EMAIL}
-            </a>. If your account has a linked email, use that address when
-            possible. Otherwise, tell us that the account is unlinked.
-            We may need to verify account ownership before processing your
-            request. Do not send passwords, verification codes, or private
-            deletion receipts. The planned iPhone release is intended to
-            allow existing signed-in users to initiate a deletion request
-            and check its status in the app. Signing out or submitting a
-            request does not itself delete an account.
+            </a>. Please do not send passwords or verification codes.
           </p>
         </section>
 
@@ -211,8 +194,7 @@ export default function PrivacyPage() {
           <p>
             {PRODUCT_NAME} is not directed at children under 13, and we do not
             knowingly collect personal information from children under 13. If
-            you believe a child has given us personal information, email us
-            and we will delete it.
+            you believe a child has given us personal information, email us.
           </p>
         </section>
 
