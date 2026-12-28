@@ -40,8 +40,7 @@ export default function SupportPage() {
           Need help with {PRODUCT_NAME}?
         </p>
         <p className="mt-3 leading-relaxed text-[var(--muted)]">
-          Email us and we will help with your account, a listing, or the app.
-          A reply may take 1–2 business days.
+          Email us about your account, a listing, or the app.
         </p>
       </header>
 
