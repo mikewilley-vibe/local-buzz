@@ -10,15 +10,15 @@ export const metadata: Metadata = {
 const topics = [
   {
     title: "Signing in",
-    body: "Browsing does not require an account. To keep contributions with you, add your email. The website sends a sign-in link. The app sends a one-time code. Check spam if it does not arrive, then request another.",
+    body: "Browsing does not require an account. The website supports email sign-in links, and earlier app versions may use a one-time code. The iPhone Version 1.0 focuses on browsing without registration. If you need help accessing an existing account, email us. iPhone Version 1.0 does not provide an in-app account deletion request or status option.",
   },
   {
     title: "Adding a listing",
-    body: "Use Add a listing on the website, or submit from the app. Include the venue, city, days, and what is happening. Community submissions are reviewed before they appear on the calendar.",
+    body: "Use Add a listing on the website where available, or email us your suggestion. Include the venue, city, days, and what is happening. Community submissions are reviewed before they appear on the calendar. In-app submissions are disabled in iPhone Version 1.0.",
   },
   {
     title: "Incorrect listing",
-    body: "Open the listing and send a report with what changed, or email us the venue name and what is wrong. We review reports before we update the public calendar.",
+    body: "Email us the venue name, listing, and what needs correcting. Where a report option is available on the website or an earlier app version, you can also use it. We review reports before we update the public calendar.",
   },
   {
     title: "App Store and TestFlight",
@@ -40,8 +40,7 @@ export default function SupportPage() {
           Need help with {PRODUCT_NAME}?
         </p>
         <p className="mt-3 leading-relaxed text-[var(--muted)]">
-          Email us and we will help with your account, a listing, or the app.
-          A reply may take 1–2 business days.
+          Email us about your account, a listing, or the app.
         </p>
       </header>
 
