@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { PRODUCT_NAME, SUPPORT_EMAIL } from "@/lib/brand";
 
-const LAST_UPDATED = "December 27, 2026";
+const LAST_UPDATED = "December 28, 2026";
 
 export const metadata: Metadata = {
   title: `Privacy Policy — ${PRODUCT_NAME}`,
@@ -107,6 +107,7 @@ export default function PrivacyPage() {
             as IP address, device or browser type, and the time of a request.
             The mobile app is built with Expo. We do not use a separate Expo
             analytics product.
+            Supabase API logs can include the IP address, IP-derived city, region and country, request path, status, time, user agent and request identifiers. When an existing session is present, logs may also include account and session identifiers. Supabase documents seven-day API log retention for Pro plans; other records and backups may have different retention.
           </p>
         </section>
 
